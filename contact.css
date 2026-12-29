@@ -1,0 +1,425 @@
+
+/* =========================
+   تنسيق الواجهة الرئيسية لصفحة التواصل
+========================= */
+
+/* المساحة الرئيسية للواجهة */
+.contact-hero {
+    min-height: 390px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 8%;
+    text-align: center;
+
+    /* صورة الغروب والطائرة مع طبقة لتحسين وضوح النص */
+    background:
+        linear-gradient(rgba(18, 59, 80, 0.25), rgba(18, 59, 80, 0.35)),
+        url("images/contact-hero.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* محتوى الواجهة */
+.contact-hero-content {
+    max-width: 750px;
+}
+
+/* العنوان الإنجليزي الصغير */
+.contact-hero-content span {
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+/* العنوان الرئيسي */
+.contact-hero-content h1 {
+    color: #FFFFFF;
+    font-size: 43px;
+    line-height: 1.5;
+    margin: 20px 0;
+}
+
+/* وصف الواجهة */
+.contact-hero-content p {
+    color: #FFFFFF;
+    font-size: 18px;
+    line-height: 1.9;
+    margin-bottom: 28px;
+}
+
+/* زر التواصل */
+.contact-hero-btn {
+    display: inline-block;
+    background-color: var(--dark-color);
+    color: #FFFFFF;
+    padding: 15px 32px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+/* حركة الزر عند مرور الماوس */
+.contact-hero-btn:hover {
+    background-color: var(--primary-color);
+    transform: translateY(-4px);
+}
+
+/* تنسيق الواجهة على الموبايل */
+@media (max-width: 768px) {
+
+    .contact-hero {
+        min-height: 320px;
+        padding: 40px 6%;
+    }
+
+    .contact-hero-content h1 {
+        font-size: 29px;
+    }
+
+    .contact-hero-content p {
+        font-size: 15px;
+    }
+}
+
+/* =========================
+   تنسيق قسم معلومات التواصل
+========================= */
+
+
+/* الخلفية العامة للقسم */
+.contact-main-section {
+    padding: 65px 4%;
+    background: linear-gradient(135deg, #FFF8F5, #FCECEF);
+}
+
+/* عنوان القسم */
+.contact-main-heading {
+    text-align: center;
+    margin-bottom: 38px;
+}
+
+.contact-main-heading span {
+    color: var(--primary-color);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.contact-main-heading h2 {
+    color: var(--dark-color);
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.contact-main-heading p {
+    color: var(--text-color);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* توزيع الأعمدة الثلاثة */
+.contact-main-grid {
+    display: grid;
+    grid-template-columns: 1.05fr 0.9fr 1.1fr;
+    align-items: stretch;
+    gap: 20px;
+    max-width: 1450px;
+    margin: auto;
+    /* جعل ترتيب الأعمدة من اليسار إلى اليمين */
+direction: ltr;
+/* الحفاظ على اتجاه الكتابة العربي داخل البطاقات */
+.contact-travel-image,
+.contact-info-card,
+.contact-message-card {
+    direction: rtl;
+}
+}
+
+/* =================================
+   العمود الأول: صورة السفر
+================================= */
+
+/* إطار الصورة */
+.contact-travel-image {
+    min-height: 620px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 22px;
+    box-shadow: 0 10px 28px rgba(18, 59, 80, 0.12);
+}
+
+/* الصورة نفسها */
+.contact-travel-image img {
+    width: 100%;
+    height: 100%;
+    min-height: 620px;
+    object-fit: cover;
+    display: block;
+}
+
+/* طبقة النص فوق الصورة */
+.contact-image-caption {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    padding: 45px 25px 28px;
+    color: white;
+    background: linear-gradient(
+        transparent,
+        rgba(18, 59, 80, 0.95)
+    );
+    text-align: center;
+}
+
+/* العبارة الإنجليزية فوق الصورة */
+.contact-image-caption span {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* عنوان الصورة */
+.contact-image-caption h3 {
+    font-size: 27px;
+    margin: 13px 0;
+}
+
+/* وصف الصورة */
+.contact-image-caption p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* =================================
+   العمود الثاني: معلومات التواصل
+================================= */
+
+/* بطاقة المعلومات */
+.contact-info-card {
+    padding: 30px 22px;
+    background-color: white;
+    border-radius: 22px;
+    box-shadow: 0 10px 28px rgba(18, 59, 80, 0.07);
+    text-align: right;
+}
+
+/* العنوان الإنجليزي الصغير */
+.contact-small-title {
+    display: inline-block;
+    background-color: #FCE4E8;
+    color: var(--dark-color);
+    padding: 9px 18px;
+    border-radius: 25px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* عنوان البطاقة */
+.contact-info-card h2,
+.contact-message-card h2 {
+    color: var(--dark-color);
+    font-size: 25px;
+    margin: 18px 0 12px;
+}
+
+/* وصف البطاقة */
+.contact-card-description {
+    color: var(--text-color);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+/* صف معلومات التواصل */
+.contact-detail-row {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 13px 0;
+    border-bottom: 1px solid #F0E9E9;
+}
+
+/* إزالة الخط من آخر معلومة */
+.contact-detail-row:last-child {
+    border-bottom: none;
+}
+
+/* دائرة الأيقونة */
+.contact-detail-icon {
+    width: 52px;
+    height: 52px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: #FCE4E8;
+    color: var(--dark-color);
+    font-size: 24px;
+}
+
+/* عنوان كل معلومة */
+.contact-detail-row h3 {
+    color: var(--dark-color);
+    font-size: 15px;
+    margin: 0 0 5px;
+}
+
+/* نص كل معلومة */
+.contact-detail-row p {
+    color: var(--text-color);
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* =================================
+   العمود الثالث: نموذج الرسالة
+================================= */
+
+/* بطاقة النموذج */
+.contact-message-card {
+    padding: 30px;
+    background-color: white;
+    border-radius: 22px;
+    box-shadow: 0 10px 28px rgba(18, 59, 80, 0.07);
+    text-align: right;
+}
+
+/* مجموعة الحقل */
+.contact-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 17px;
+}
+
+/* اسم الحقل */
+.contact-field label {
+    color: var(--dark-color);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* حقول الكتابة */
+.contact-field input,
+.contact-field textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 15px;
+    border: 1px solid #E8DFE3;
+    border-radius: 10px;
+    background-color: #FFFBFC;
+    color: var(--dark-color);
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+/* تأثير التركيز على الحقول */
+.contact-field input:focus,
+.contact-field textarea:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(44, 137, 144, 0.12);
+}
+
+/* مربع الرسالة */
+.contact-field textarea {
+    resize: vertical;
+}
+
+/* زر الإرسال */
+.contact-send-btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background-color: var(--dark-color);
+    color: white;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* حركة زر الإرسال */
+.contact-send-btn:hover {
+    background-color: var(--primary-color);
+    transform: translateY(-3px);
+}
+
+/* =================================
+   تجاوب التصميم مع الشاشات المختلفة
+================================= */
+
+@media (max-width: 1050px) {
+
+    /* عرض عمودين بدل ثلاثة */
+    .contact-main-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* جعل الصورة تمتد على عمودين */
+    .contact-travel-image {
+        grid-column: 1 / -1;
+        min-height: 350px;
+    }
+
+    .contact-travel-image img {
+        min-height: 350px;
+        max-height: 450px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    /* ترتيب البطاقات تحت بعضها */
+    .contact-main-section {
+        padding: 45px 5%;
+    }
+
+    .contact-main-heading h2 {
+        font-size: 28px;
+    }
+
+    .contact-main-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-travel-image {
+        grid-column: auto;
+        min-height: 380px;
+    }
+
+    .contact-travel-image img {
+        min-height: 380px;
+    }
+
+    .contact-info-card,
+    .contact-message-card {
+        padding: 25px 20px;
+    }
+}
+
+
+/* ترتيب البطاقات على الموبايل */
+@media (max-width: 768px) {
+    .contact-layout {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .contact-form-box {
+        padding: 25px;
+    }
+}

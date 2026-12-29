@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- الهيدر الرئيسي لموقع TRAVIA -->
+<header class="main-header">
+
+    <!-- شعار الوكالة -->
+    <div class="logo">
+        TRAVIA
+    </div>
+
+    <!-- زر فتح وإغلاق القائمة على الموبايل -->
+    <button class="menu-toggle" id="menu-toggle" aria-label="فتح القائمة">
+        ☰
+    </button>
+
+    <!-- روابط التنقل الرئيسية -->
+    <nav class="main-nav" id="main-nav">
+        <a href="index.html" class="active">الرئيسية</a>
+        <a href="destinations.html">الوجهات</a>
+        <a href="offers.html">عروضنا</a>
+       <a href="services.html">خدماتنا</a>
+        <a href="index.html#about">من نحن</a>
+        <a href="index.html#contact">تواصل معنا</a>
+
+        <!-- زر الحجز المميز -->
+        <a href="booking.html" class="nav-booking">
+            احجز رحلتك
+        </a>
+    </nav>
+
+</header>
+
+<main>
+
+ <section class="hero">
+    <div class="hero-content">
+        
+        <h1>رحلتك القادمة تبدأ من هنا</h1>
+
+        <p>
+            اكتشف أجمل الوجهات حول العالم،
+            واستمتع بتجربة سفر مليئة بالمغامرات والذكريات.
+        </p>
+
+        <a href="destinations.html" class="hero-btn">
+            اكتشف وجهاتنا
+        </a>
+    </div>
+</section>
+<div class="destination-container">
+<div class="destination-card">
+<img src="images/greece.jpg" alt="اليونان">
+    <h3>اليونان</h3>
+
+    <p>اكتشف جمال جزيرة سانتوريني.</p>
+
+    <a href="destinations.html">اكتشف المزيد</a>
+
+</div>
+<div class="destination-card">
+<img src="images/turkey.jpg" alt="تركيا">
+    <h3>تركيا</h3>
+
+    <p>استمتع بسحر إسطنبول وجمال طبيعتها.</p>
+
+    <a href="destinations.html">اكتشف المزيد</a>
+
+</div>
+<div class="destination-card">
+<img src="images/maldives.jpg" alt="المالديف">
+    <h3>المالديف</h3>
+
+    <p>استرخِ بين المياه الفيروزية والشواطئ الساحرة.</p>
+
+    <a href="destinations.html">اكتشف المزيد</a>
+
+</div>
+<div class="destination-card">
+<img src="images/italy.jpg" alt="إيطاليا">
+    <h3>إيطاليا</h3>
+
+    <p>اكتشف سحر روما وشوارعها التاريخية.</p>
+
+    <a href="destinations.html">اكتشف المزيد</a>
+
+</div>
+</div>
+<section class="offers" id="offers">
+
+    <h2>عروضنا المميزة</h2>
+
+    <p>اختاري باقتك القادمة واستمتعي بتجربة سفر لا تُنسى.</p>
+
+    <div class="offers-container">
+
+        <div class="offer-card">
+            <img src="images/maldives.jpg" alt="جزر المالديف">
+
+            <div class="offer-info">
+                <span>شهر العسل</span>
+                <h3>رحلة رومانسية إلى المالديف</h3>
+                <p>استمتعي بإقامة ساحرة وسط المياه الفيروزية والشواطئ البيضاء.</p>
+                <p class="offer-duration">المدة: 5 أيام</p>
+                <a href="booking.html">احجزي الآن</a>
+            </div>
+        </div>
+
+        <div class="offer-card">
+            <img src="images/switzerland.jpg" alt="سويسرا">
+
+            <div class="offer-info">
+                <span>المغامرة</span>
+                <h3>اكتشفي جمال سويسرا</h3>
+                <p>مغامرة بين الجبال الخضراء والبحيرات والطبيعة الخلابة.</p>
+                <p class="offer-duration">المدة: 7 أيام</p>
+                <a href="booking.html">احجزي الآن</a>
+            </div>
+        </div>
+
+        <div class="offer-card">
+            <img src="images/bali.jpg" alt="بالي">
+
+            <div class="offer-info">
+                <span>الاستجمام</span>
+                <h3>استمتعي بسحر بالي</h3>
+                <p>رحلة للاسترخاء بين الشواطئ الاستوائية والطبيعة الجميلة.</p>
+                <p class="offer-duration">المدة: 6 أيام</p>
+                <a href="booking.html">احجزي الآن</a>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- قسم خدمات TRAVIA -->
+<section class="services" id="services">
+
+    <!-- عنوان القسم والوصف -->
+    <div class="services-heading">
+        <h2>خدماتنا</h2>
+        <p>كل ما تحتاجينه لرحلة مريحة ومميزة</p>
+    </div>
+
+    <!-- حاوية بطاقات الخدمات الأربع -->
+    <div class="services-container">
+
+        <!-- خدمة حجز تذاكر الطيران -->
+        <div class="service-card">
+            <img src="images/flight.jpg" alt="حجز تذاكر الطيران">
+            <h3>تذاكر الطيران</h3>
+            <p>نساعدك في اختيار رحلات الطيران المناسبة لوجهتك.</p>
+        </div>
+
+        <!-- خدمة حجز الفنادق -->
+        <div class="service-card">
+            <img src="images/hotel.jpg" alt="حجز الفنادق">
+            <h3>حجز الفنادق</h3>
+            <p>اختاري إقامتك المثالية واستمتعي براحة طوال رحلتك.</p>
+        </div>
+
+        <!-- خدمة تنظيم الرحلات السياحية -->
+        <div class="service-card">
+            <img src="images/tour.jpg" alt="تنظيم الرحلات السياحية">
+            <h3>الرحلات السياحية</h3>
+            <p>اكتشفي أماكن جديدة مع برامج سياحية ممتعة.</p>
+        </div>
+
+        <!-- خدمة الاستشارات السياحية -->
+        <div class="service-card">
+            <img src="images/advice.jpg" alt="الاستشارات السياحية">
+            <h3>الاستشارات السياحية</h3>
+            <p>نقدم لك النصائح لمساعدتك في التخطيط لرحلتك.</p>
+        </div>
+
+    </div>
+</section>
+
+</main>
+
+<!-- الفوتر الرئيسي لموقع TRAVIA -->
+<footer class="footer">
+
+    <!-- الأعمدة الرئيسية للفوتر -->
+    <div class="footer-container">
+
+        <!-- العمود الأول: نبذة عن الوكالة -->
+        <div class="footer-about">
+            <h2>TRAVIA</h2>
+            <p>
+                نرافقك في اكتشاف أجمل الوجهات حول العالم،
+                ونساعدك في التخطيط لرحلة مليئة بالذكريات الجميلة.
+            </p>
+        </div>
+
+        <!-- العمود الثاني: روابط الموقع -->
+        <div class="footer-links">
+            <h3>روابط سريعة</h3>
+            <a href="index.html">الرئيسية</a>
+            <a href="destinations.html">الوجهات</a>
+            <a href="index.html#offers">عروضنا</a>
+            <a href="index.html#services">خدماتنا</a>
+            <a href="booking.html">احجز رحلتك</a>
+        </div>
+
+        <!-- العمود الثالث: التواصل -->
+        <div class="footer-contact">
+            <h3>تواصل معنا</h3>
+            <p>هل تخططين لرحلتك القادمة؟</p>
+            <p>نحن هنا لمساعدتك في اختيار رحلتك.</p>
+            <a href="booking.html">تواصلي معنا</a>
+        </div>
+
+    </div>
+
+    <!-- حقوق النشر -->
+    <div class="copyright">
+        <p>© 2026 TRAVIA. جميع الحقوق محفوظة.</p>
+    </div>
+
+</footer>
+
+<!-- ربط ملف JavaScript لتشغيل التفاعلات -->
+<script src="script.js"></script>
+</body>
+</html>

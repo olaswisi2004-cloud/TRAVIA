@@ -1,0 +1,304 @@
+/* =========================
+   الواجهة الترحيبية لصفحة الوجهات
+========================= */
+
+/* تنسيق القسم والصورة الخلفية */
+.destinations-hero {
+    min-height: 380px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 50px 20px;
+
+    /* صورة الخلفية مع طبقة شفافة */
+    background:
+        linear-gradient(rgba(18, 59, 80, 0.65), rgba(18, 59, 80, 0.65)),
+        url("images/hero.jpg");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+/* تحديد عرض محتوى الواجهة */
+.destinations-hero-content {
+    max-width: 800px;
+}
+
+/* تنسيق العنوان الرئيسي */
+.destinations-hero h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+/* تنسيق وصف الواجهة */
+.destinations-hero p {
+    font-size: 18px;
+    line-height: 1.9;
+}
+
+/* =========================
+   تنسيق قسم البحث عن الوجهات
+========================= */
+
+/* المساحة العامة لقسم البحث */
+.destination-search {
+    padding: 60px 8%;
+    text-align: center;
+    background-color: var(--background-color);
+}
+
+/* تنسيق عنوان البحث */
+.search-heading h2 {
+    color: var(--dark-color);
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+/* تنسيق وصف البحث */
+.search-heading p {
+    color: var(--text-color);
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* تنسيق حقل البحث */
+.search-box input {
+    width: 100%;
+    max-width: 550px;
+    padding: 16px 20px;
+    border: 1px solid #DDDDDD;
+    border-radius: 10px;
+    font-size: 16px;
+    outline: none;
+    direction: rtl;
+    transition: 0.3s ease;
+}
+
+/* تأثير الحقل عند الضغط عليه */
+.search-box input:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(44, 137, 144, 0.12);
+}
+
+/* تنسيق زر عرض الكل */
+#show-all {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+    margin-top: 20px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* تأثير الزر عند مرور الماوس */
+#show-all:hover {
+    background-color: var(--dark-color);
+    transform: translateY(-3px);
+}
+/* تحسين قسم البحث على شاشات الموبايل */
+@media (max-width: 768px) {
+
+    .destination-search {
+        padding: 45px 6%;
+    }
+
+    .search-heading h2 {
+        font-size: 24px;
+        line-height: 1.6;
+    }
+
+    .search-heading p {
+        font-size: 14px;
+    }
+
+    .search-box input {
+        width: 100%;
+        box-sizing: border-box;
+        font-size: 14px;
+        padding: 14px;
+    }
+
+    #show-all {
+        width: 100%;
+        max-width: 550px;
+        padding: 13px;
+    }
+}
+/* =========================
+   تنسيق بطاقات الوجهات السياحية
+========================= */
+
+/* المساحة العامة لقسم الوجهات */
+.destinations-list {
+    padding: 70px 8%;
+    text-align: center;
+    background-color: var(--white-color);
+}
+
+/* عنوان قسم الوجهات */
+.destinations-list-heading h2 {
+    color: var(--dark-color);
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+/* وصف قسم الوجهات */
+.destinations-list-heading p {
+    color: var(--text-color);
+    line-height: 1.8;
+    margin-bottom: 40px;
+}
+
+/* توزيع البطاقات في ثلاثة أعمدة */
+.destinations-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* الشكل العام لكل بطاقة */
+.destination-item {
+    background-color: var(--background-color);
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: right;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    transition: 0.3s ease;
+}
+
+/* حركة البطاقة عند مرور الماوس */
+.destination-item:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.13);
+}
+
+/* توحيد حجم صور الوجهات */
+.destination-item img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+/* المساحة الداخلية للنصوص */
+.destination-info {
+    padding: 20px;
+}
+
+/* اسم الدولة */
+.destination-info h3 {
+    color: var(--primary-color);
+    font-size: 21px;
+    margin: 0 0 12px;
+}
+
+/* وصف الوجهة */
+.destination-info p {
+    color: var(--text-color);
+    line-height: 1.8;
+    font-size: 14px;
+    min-height: 75px;
+}
+
+/* زر الحجز */
+.destination-info a {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: white;
+    text-decoration: none;
+    padding: 11px 22px;
+    border-radius: 8px;
+    margin-top: 10px;
+    transition: 0.3s ease;
+}
+
+/* تأثير زر الحجز */
+.destination-info a:hover {
+    background-color: var(--dark-color);
+    transform: translateY(-3px);
+}
+
+/* إخفاء البطاقة عند عدم تطابق البحث */
+.destination-item.hidden {
+    display: none;
+}
+
+/* تنسيق رسالة عدم وجود نتائج */
+#no-results {
+    color: var(--text-color);
+    margin-top: 30px;
+    font-weight: bold;
+}
+
+/* تنسيق البطاقات على التابلت والموبايل */
+@media (max-width: 900px) {
+    .destinations-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* عرض بطاقة واحدة في كل صف على الموبايل */
+@media (max-width: 600px) {
+    .destinations-list {
+        padding: 45px 6%;
+    }
+
+    .destinations-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .destinations-list-heading h2 {
+        font-size: 25px;
+    }
+
+    .destination-item img {
+        height: 220px;
+    }
+}
+/* جعل مربع البحث مرجعًا لمكان الأيقونة */
+.search-box {
+    position: relative;
+    max-width: 550px;
+    margin: auto;
+}
+
+/* تنسيق أيقونة البحث */
+.search-icon {
+    position: absolute;
+    right: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--primary-color);
+    font-size: 27px;
+    pointer-events: none;
+}
+
+/* ترك مساحة للأيقونة داخل حقل البحث */
+.search-box input {
+    box-sizing: border-box;
+    padding-right: 55px;
+}
+
+
+/* تنسيق زر مسح البحث */
+#clear-search {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: #888888;
+    font-size: 25px;
+    cursor: pointer;
+    display: none;
+}
+
+/* تغيير لون علامة المسح عند المرور عليها */
+#clear-search:hover {
+    color: var(--primary-color);
+}

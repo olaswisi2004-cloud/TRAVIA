@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- عنوان صفحة الوجهات -->
+<title>TRAVIA | الوجهات السياحية</title>
+<!-- ربط صفحة الوجهات بملف التنسيق الرئيسي -->
+<link rel="stylesheet" href="style.css">
+<!-- ربط تنسيقات صفحة الوجهات الخاصة -->
+<link rel="stylesheet" href="destinations.css">
+</head>
+<!-- بداية محتوى صفحة الوجهات -->
+<body>
+<!-- الهيدر الرئيسي لموقع TRAVIA -->
+<header class="main-header">
+
+    <!-- شعار الوكالة -->
+    <div class="logo">
+        TRAVIA
+    </div>
+
+    <!-- زر فتح وإغلاق القائمة على الموبايل -->
+    <button class="menu-toggle" id="menu-toggle" aria-label="فتح القائمة">
+        ☰
+    </button>
+
+    <!-- روابط التنقل الرئيسية -->
+    <nav class="main-nav" id="main-nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="destinations.html" class="active">الوجهات</a>
+        <a href="index.html#offers">عروضنا</a>
+       <a href="services.html">خدماتنا</a>
+        <a href="index.html#about">من نحن</a>
+        <a href="index.html#contact">تواصل معنا</a>
+
+        <!-- زر الحجز المميز -->
+        <a href="booking.html" class="nav-booking">
+            احجز رحلتك
+        </a>
+    </nav>
+
+</header>
+
+<!-- الواجهة الترحيبية لصفحة الوجهات -->
+<section class="destinations-hero">
+
+    <!-- محتوى الواجهة الترحيبية -->
+    <div class="destinations-hero-content">
+
+        <!-- العنوان الرئيسي -->
+        <h1>وجهات تأخذك إلى عالم من الجمال</h1>
+
+        <!-- وصف الصفحة -->
+        <p>
+            من الشواطئ الساحرة إلى المدن التاريخية،
+            اكتشفي أماكن تستحق أن تكون رحلتك القادمة.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- قسم البحث عن الوجهات السياحية -->
+<section class="destination-search">
+
+    <!-- عنوان ووصف قسم البحث -->
+    <div class="search-heading">
+        <h2>اكتشفي وجهتك المفضلة</h2>
+        <p>ابحثي بين أجمل الوجهات حول العالم</p>
+    </div>
+
+   
+<!-- مربع البحث عن الوجهات -->
+<div class="search-box">
+
+    <!-- أيقونة العدسة -->
+    <span class="search-icon">⌕</span>
+
+    <!-- حقل البحث -->
+    <input
+        type="text"
+        id="destination-search"
+        placeholder="اكتبي اسم الدولة بالعربي أو الإنجليزي..."
+    >
+
+    <!-- زر مسح البحث -->
+    <button type="button" id="clear-search" aria-label="مسح البحث">
+        ×
+    </button>
+
+</div>
+
+    <!-- زر عرض جميع الوجهات -->
+    <button type="button" id="show-all">
+        عرض الكل
+    </button>
+
+</section>
+
+<!-- قسم الوجهات السياحية -->
+<section class="destinations-list">
+
+    <!-- عنوان قسم الوجهات -->
+    <div class="destinations-list-heading">
+        <h2>وجهاتنا السياحية</h2>
+        <p>اختاري وجهتك القادمة وانطلقي في رحلة لا تُنسى</p>
+    </div>
+
+    <!-- حاوية بطاقات الوجهات -->
+    <div class="destinations-grid">
+
+        <!-- بطاقة اليونان -->
+        <div class="destination-item" data-country="اليونان greece">
+            <img src="images/greece.jpg" alt="اليونان">
+            <div class="destination-info">
+                <h3>اليونان | Greece</h3>
+                <p>استمتعي بجمال الجزر والمباني البيضاء المطلة على البحر.</p>
+                <a href="booking.html">احجزي رحلتك</a>
+            </div>
+        </div>
+
+        <!-- بطاقة تركيا -->
+        <div class="destination-item" data-country="تركيا turkey">
+            <img src="images/turkey.jpg" alt="تركيا">
+            <div class="destination-info">
+                <h3>تركيا | Turkey</h3>
+                <p>اكتشفي المدن التاريخية والطبيعة والأسواق الجميلة.</p>
+                <a href="booking.html">احجزي رحلتك</a>
+            </div>
+        </div>
+
+        <!-- بطاقة المالديف -->
+        <div class="destination-item" data-country="المالديف maldives">
+            <img src="images/maldives.jpg" alt="المالديف">
+            <div class="destination-info">
+                <h3>المالديف | Maldives</h3>
+                <p>استرخِي على الشواطئ البيضاء وسط المياه الفيروزية.</p>
+                <a href="booking.html">احجزي رحلتك</a>
+            </div>
+        </div>
+
+        <!-- بطاقة إيطاليا -->
+        <div class="destination-item" data-country="إيطاليا italy">
+            <img src="images/italy.jpg" alt="إيطاليا">
+            <div class="destination-info">
+                <h3>إيطاليا | Italy</h3>
+                <p>اكتشفي الفن والتاريخ والشوارع الإيطالية الساحرة.</p>
+                <a href="booking.html">احجزي رحلتك</a>
+            </div>
+        </div>
+
+        <!-- بطاقة سويسرا -->
+        <div class="destination-item" data-country="سويسرا switzerland">
+            <img src="images/switzerland.jpg" alt="سويسرا">
+            <div class="destination-info">
+                <h3>سويسرا | Switzerland</h3>
+                <p>استمتعي بالجبال الخضراء والبحيرات والمناظر الخلابة.</p>
+                <a href="booking.html">احجزي رحلتك</a>
+            </div>
+        </div>
+
+        <!-- بطاقة بالي -->
+        <div class="destination-item" data-country="بالي bali">
+            <img src="images/bali.jpg" alt="بالي">
+            <div class="destination-info">
+                <h3>بالي | Bali</h3>
+                <p>عيشي تجربة استوائية بين الشواطئ والطبيعة الساحرة.</p>
+                <a href="booking.html">احجزي رحلتك</a>
+            </div>
+        </div>
+
+        <!-- بطاقة فرنسا -->
+        <div class="destination-item" data-country="فرنسا france">
+            <img src="images/france.jpg" alt="فرنسا">
+            <div class="destination-info">
+                <h3>فرنسا | France</h3>
+                <p>اكتشفي سحر باريس ومعالمها وشوارعها الجميلة.</p>
+                <a href="booking.html">احجزي رحلتك</a>
+            </div>
+        </div>
+
+        <!-- بطاقة اليابان -->
+        <div class="destination-item" data-country="اليابان japan">
+            <img src="images/japan.jpg" alt="اليابان">
+            <div class="destination-info">
+                <h3>اليابان | Japan</h3>
+                <p>استمتعي بالطبيعة الساحرة والثقافة اليابانية المميزة.</p>
+                <a href="booking.html">احجزي رحلتك</a>
+            </div>
+        </div>
+
+        <!-- بطاقة مصر -->
+        <div class="destination-item" data-country="مصر egypt">
+            <img src="images/egypt.jpg" alt="مصر">
+            <div class="destination-info">
+                <h3>مصر | Egypt</h3>
+                <p>اكتشفي الحضارة المصرية العريقة والأهرامات.</p>
+                <a href="booking.html">احجزي رحلتك</a>
+            </div>
+        </div>
+
+        <!-- بطاقة الإمارات -->
+        <div class="destination-item" data-country="الإمارات uae">
+            <img src="images/uae.jpg" alt="الإمارات">
+            <div class="destination-info">
+                <h3>الإمارات | UAE</h3>
+                <p>عيشي تجربة مميزة بين المعالم الحديثة والتسوق.</p>
+                <a href="booking.html">احجزي رحلتك</a>
+            </div>
+        </div>
+
+        <!-- بطاقة لندن -->
+        <div class="destination-item" data-country="لندن london">
+            <img src="images/london.jpg" alt="لندن">
+            <div class="destination-info">
+                <h3>لندن | London</h3>
+                <p>استكشفي المعالم التاريخية والأجواء البريطانية الجميلة.</p>
+                <a href="booking.html">احجزي رحلتك</a>
+            </div>
+        </div>
+
+        <!-- بطاقة القدس -->
+        <div class="destination-item" data-country="القدس jerusalem">
+            <img src="images/jerusalem.jpg" alt="القدس">
+            <div class="destination-info">
+                <h3>القدس | Jerusalem 🇵🇸</h3>
+                <p>اكتشفي سحر المدينة المقدسة وتاريخها العريق ومعالمها الأصيلة.</p>
+                <a href="booking.html">احجزي رحلتك</a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- رسالة تظهر عندما لا توجد نتائج -->
+    <p id="no-results" hidden>لم نعثر على وجهتك، جربي البحث باسم دولة أخرى.</p>
+
+</section>
+
+<!-- الفوتر الرئيسي لموقع TRAVIA -->
+<footer class="footer">
+
+    <!-- الأعمدة الرئيسية للفوتر -->
+    <div class="footer-container">
+
+        <!-- العمود الأول: نبذة عن الوكالة -->
+        <div class="footer-about">
+            <h2>TRAVIA</h2>
+            <p>
+                نرافقك في اكتشاف أجمل الوجهات حول العالم،
+                ونساعدك في التخطيط لرحلة مليئة بالذكريات الجميلة.
+            </p>
+        </div>
+
+        <!-- العمود الثاني: روابط الموقع -->
+        <div class="footer-links">
+            <h3>روابط سريعة</h3>
+            <a href="index.html">الرئيسية</a>
+            <a href="destinations.html">الوجهات</a>
+           <a href="offers.html">عروضنا</a>
+            <a href="index.html#services">خدماتنا</a>
+            <a href="booking.html">احجز رحلتك</a>
+        </div>
+
+        <!-- العمود الثالث: التواصل -->
+        <div class="footer-contact">
+            <h3>تواصل معنا</h3>
+            <p>هل تخططين لرحلتك القادمة؟</p>
+            <p>نحن هنا لمساعدتك في اختيار رحلتك.</p>
+            <a href="booking.html">تواصلي معنا</a>
+        </div>
+
+    </div>
+
+    <!-- حقوق النشر -->
+    <div class="copyright">
+        <p>© 2026 TRAVIA. جميع الحقوق محفوظة.</p>
+    </div>
+
+</footer>
+
+<!-- ربط ملف JavaScript -->
+<script src="script.js"></script>
+</body>
+</html>

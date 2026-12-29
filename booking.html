@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <!-- تحديد ترميز اللغة العربية -->
+    <meta charset="UTF-8">
+
+    <!-- جعل الصفحة متجاوبة مع الموبايل -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- عنوان صفحة الحجز -->
+    <title>احجز رحلتك | TRAVIA</title>
+
+    <!-- ربط التنسيق العام للموقع -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ربط تنسيقات صفحة الحجز -->
+    <link rel="stylesheet" href="booking.css">
+</head>
+
+<body>
+
+    <!-- الهيدر الرئيسي لموقع TRAVIA -->
+    <header class="main-header">
+
+        <!-- شعار الوكالة -->
+        <div class="logo">TRAVIA</div>
+
+        <!-- زر قائمة الموبايل -->
+        <button class="menu-toggle" id="menu-toggle"
+                aria-label="فتح القائمة">☰</button>
+
+        <!-- روابط التنقل -->
+        <nav class="main-nav" id="main-nav">
+
+            <a href="index.html">الرئيسية</a>
+            <a href="destinations.html">الوجهات</a>
+            <a href="offers.html">عروضنا</a>
+            <a href="services.html">خدماتنا</a>
+            <a href="index.html#about">من نحن</a>
+            <a href="index.html#contact">تواصل معنا</a>
+            <a href="booking.html" class="nav-booking active">احجز رحلتك</a>
+
+        </nav>
+    </header>
+
+   
+    <!-- الواجهة الترحيبية لصفحة الحجز -->
+    <section class="booking-hero">
+
+        <!-- النص الترحيبي -->
+        <div class="booking-hero-content">
+            <span>TRAVIA BOOKING</span>
+
+            <h1>رحلتك القادمة تبدأ بخطوة!</h1>
+
+            <p>
+                اختاري وجهتك المفضلة ودعينا نساعدك
+                في التخطيط لرحلة مليئة بالذكريات الجميلة.
+            </p>
+
+            <!-- زر الانتقال إلى نموذج الحجز -->
+            <a href="#booking-form" class="booking-hero-btn">
+                ابدأ الحجز
+            </a>
+        </div>
+
+        <!-- صورة السفر -->
+        <div class="booking-hero-image">
+            <img src="images/booking-hero.jpg"
+                 alt="جزيرة استوائية ومياه فيروزية">
+        </div>
+
+    </section>
+
+    <!-- قسم نموذج الحجز -->
+    <section class="booking-section" id="booking-form">
+
+        <!-- عنوان نموذج الحجز -->
+        <div class="booking-heading">
+            <span>START YOUR JOURNEY</span>
+            <h2>احجز رحلتك الآن</h2>
+            <p>املأ البيانات التالية لنساعدك في ترتيب رحلتك القادمة.</p>
+        </div>
+
+        <!-- بطاقة نموذج الحجز -->
+        <form class="booking-form" id="travel-booking-form">
+
+            <!-- الاسم الكامل -->
+            <div class="form-group">
+                <label for="full-name">الاسم الكامل</label>
+                <input type="text" id="full-name"
+                       placeholder="أدخل اسمك الكامل" required>
+            </div>
+
+            <!-- البريد الإلكتروني -->
+            <div class="form-group">
+                <label for="email">البريد الإلكتروني</label>
+                <input type="email" id="email"
+                       placeholder="example@email.com" required>
+            </div>
+
+            <!-- رقم الهاتف -->
+            <div class="form-group">
+                <label for="phone">رقم الهاتف</label>
+                <input type="tel" id="phone"
+                       placeholder="أدخل رقم هاتفك" required>
+            </div>
+
+            <!-- اختيار العرض السياحي -->
+            <div class="form-group">
+                <label for="trip-offer">اختار العرض السياحي</label>
+                <select id="trip-offer" required>
+                    <option value="">اختر رحلتك</option>
+                    <option value="family">رحلة العائلات</option>
+                    <option value="friends">رحلة الأصدقاء - سانتوريني</option>
+                    <option value="switzerland">رحلة المغامرات - سويسرا</option>
+                </select>
+            </div>
+
+            <!-- عدد المسافرين -->
+            <div class="form-group">
+                <label for="travelers">عدد المسافرين</label>
+                <input type="number" id="travelers"
+                       min="1" value="1" required>
+            </div>
+
+            <!-- تاريخ الرحلة -->
+            <div class="form-group">
+                <label for="travel-date">تاريخ الرحلة</label>
+                <input type="date" id="travel-date" required>
+            </div>
+
+            <!-- زر إرسال نموذج الحجز -->
+            <button type="submit" class="booking-submit-btn">
+                تأكيد الحجز
+            </button>
+
+        </form>
+    </section>
+
+
+    <!-- ربط ملف JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

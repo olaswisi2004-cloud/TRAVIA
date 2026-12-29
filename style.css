@@ -1,0 +1,842 @@
+:root {
+    --primary-color: #2C8990;
+    --dark-color: #123B50;
+    --background-color: #F8F5EF;
+    --white-color: #FFFFFF;
+    --text-color: #444444;
+    --accent-color: #DCA96A;
+}
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    direction: rtl;
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: var(--white-color);
+}
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--primary-color);
+    letter-spacing: 2px;
+}
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--dark-color);
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--primary-color);
+}
+.hero {
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 50px 20px;
+
+    background:
+        linear-gradient(rgba(18, 59, 80, 0.65), rgba(18, 59, 80, 0.65)),
+       url("images/hero.jpg");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+.hero-content {
+    max-width: 750px;
+}
+
+.hero-label {
+    color: var(--accent-color);
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin: 20px 0;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+.hero-btn {
+    display: inline-block;
+    background-color: #FFFFFF;
+    color: #123B50;
+    padding: 11px 28px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    border: 2px solid #FFFFFF;
+    transition: 0.3s ease;
+}
+
+.hero-btn:hover {
+    background-color: transparent;
+    color: #FFFFFF;
+    transform: translateY(-4px);
+}
+.destinations {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.destinations h2 {
+    color: var(--dark-color);
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.destinations > p {
+    color: var(--text-color);
+    margin-bottom: 40px;
+}
+.destination-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+.destination-card {
+    background-color: var(--white-color);
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+}
+
+.destination-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.destination-card h3 {
+    color: var(--primary-color);
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.destination-card p {
+    color: var(--text-color);
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.destination-card a {
+    color: var(--dark-color);
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.destination-card a:hover {
+    color: var(--primary-color);
+}
+@media (max-width: 768px) {
+.offers-container {
+    grid-template-columns: 1fr;
+}
+    .destination-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero {
+        padding: 70px 15px;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+}
+.destination-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+/* =========================
+   تنسيق فوتر TRAVIA الجديد
+========================= */
+
+/* الخلفية والمساحة العامة للفوتر */
+.footer {
+    background-color: var(--dark-color);
+    color: var(--white-color);
+    padding: 55px 8% 20px;
+}
+
+/* توزيع أعمدة الفوتر الثلاثة بالتساوي */
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: start;
+    gap: 40px;
+    direction: rtl;
+    padding-bottom: 35px;
+}
+
+/* توحيد محاذاة محتوى الأعمدة */
+.footer-about,
+.footer-links,
+.footer-contact {
+    text-align: right;
+}
+
+/* تنسيق شعار TRAVIA */
+.footer-about h2 {
+    color: var(--accent-color);
+    font-size: 30px;
+    letter-spacing: 2px;
+    margin: 0 0 20px;
+}
+
+/* تنسيق عناوين الأعمدة */
+.footer h3 {
+    color: var(--accent-color);
+    font-size: 20px;
+    margin: 0 0 20px;
+}
+
+/* تنسيق وصف الوكالة ونصوص التواصل */
+.footer-about p,
+.footer-contact p {
+    color: #E0E0E0;
+    line-height: 1.9;
+    margin: 0 0 12px;
+}
+
+/* ترتيب روابط الموقع عموديًا */
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+/* تنسيق روابط الفوتر */
+.footer-links a,
+.footer-contact a {
+    color: var(--white-color);
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+/* تأثير الروابط عند مرور الماوس */
+.footer-links a:hover,
+.footer-contact a:hover {
+    color: var(--accent-color);
+}
+
+/* تنسيق زر التواصل */
+.footer-contact a {
+    display: inline-block;
+    background-color: var(--primary-color);
+    padding: 11px 22px;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+/* تنسيق حقوق النشر */
+.copyright {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    padding-top: 20px;
+    text-align: center;
+    color: #E0E0E0;
+    font-size: 14px;
+}
+
+/* جعل الفوتر مناسبًا لشاشات الموبايل */
+@media (max-width: 768px) {
+
+    /* عرض الأعمدة تحت بعضها */
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    /* توسيط محتوى الأعمدة على الموبايل */
+    .footer-about,
+    .footer-links,
+    .footer-contact {
+        text-align: center;
+        align-items: center;
+    }
+
+    /* ضبط المساحة الخارجية */
+    .footer {
+        padding: 40px 7% 20px;
+    }
+}
+/* =========================
+   تنسيق قسم العروض المميزة
+========================= */
+
+.offers {
+    padding: 70px 8%;
+    text-align: center;
+    background-color: #FFFFFF;
+}
+
+/* عنوان قسم العروض */
+.offers h2 {
+    color: var(--dark-color);
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+/* الوصف أسفل العنوان */
+.offers > p {
+    color: var(--text-color);
+    margin-bottom: 40px;
+}
+
+/* ترتيب بطاقات العروض */
+.offers-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* شكل بطاقة العرض */
+.offer-card {
+    background-color: var(--background-color);
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s ease;
+    text-align: right;
+}
+
+/* حركة البطاقة عند مرور الماوس */
+.offer-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* صورة العرض */
+.offer-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+/* المساحة الداخلية لمعلومات العرض */
+.offer-info {
+    padding: 20px;
+}
+
+/* نوع العرض */
+.offer-info span {
+    display: inline-block;
+    background-color: var(--accent-color);
+    color: white;
+    padding: 7px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+/* عنوان الرحلة */
+.offer-info h3 {
+    color: var(--primary-color);
+    font-size: 21px;
+    margin: 18px 0 10px;
+}
+
+/* وصف الرحلة */
+.offer-info p {
+    color: var(--text-color);
+    line-height: 1.8;
+}
+
+/* مدة الرحلة */
+.offer-info .offer-duration {
+    color: var(--dark-color);
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+/* زر احجزي الآن */
+.offer-info a {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: white;
+    text-decoration: none;
+    padding: 11px 25px;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+/* تأثير زر الحجز */
+.offer-info a:hover {
+    background-color: var(--dark-color);
+    transform: translateY(-3px);
+}
+
+/* =========================
+   تنسيق قسم خدماتنا
+========================= */
+
+/* المساحة العامة لقسم الخدمات */
+.services {
+    padding: 70px 8%;
+    text-align: center;
+    background-color: var(--background-color);
+}
+
+/* عنوان قسم الخدمات */
+.services-heading h2 {
+    color: var(--dark-color);
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+/* الوصف أسفل العنوان */
+.services-heading p {
+    color: var(--text-color);
+    margin-bottom: 40px;
+    line-height: 1.8;
+}
+
+/* ترتيب بطاقات الخدمات باستخدام CSS Grid */
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+/* الشكل العام لكل بطاقة */
+.service-card {
+    background-color: var(--white-color);
+    border-radius: 15px;
+    overflow: hidden;
+    padding-bottom: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    transition: 0.3s ease;
+}
+
+/* حركة البطاقة عند مرور الماوس */
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.13);
+}
+
+/* تنسيق صور الخدمات */
+.service-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+/* عنوان كل خدمة */
+.service-card h3 {
+    color: var(--primary-color);
+    font-size: 20px;
+    margin: 20px 10px 10px;
+}
+
+/* وصف كل خدمة */
+.service-card p {
+    color: var(--text-color);
+    line-height: 1.8;
+    font-size: 14px;
+    padding: 0 15px;
+}
+
+/* =========================
+   تنسيق الناف بار الرئيسي
+========================= */
+
+/* شكل الهيدر وتوزيع عناصره */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 7%;
+    background-color: var(--white-color);
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* تنسيق شعار TRAVIA */
+.main-header .logo {
+    color: var(--primary-color);
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* ترتيب روابط التنقل */
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+}
+
+/* تنسيق روابط الناف بار */
+.main-nav a {
+    text-decoration: none;
+    color: var(--dark-color);
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+/* تلوين الصفحة الحالية */
+.main-nav a.active {
+    color: var(--primary-color);
+}
+
+/* الحفاظ على شكل زر الحجز */
+.main-nav a.nav-booking.active {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+/* تأثير الروابط عند مرور الماوس */
+.main-nav a:hover {
+    color: var(--primary-color);
+}
+/* تنسيق زر احجز رحلتك */
+.main-nav .nav-booking {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 12px 22px;
+    border-radius: 9px;
+    transition: 0.3s ease;
+}
+
+/* تأثير زر الحجز */
+.main-nav .nav-booking:hover {
+    background-color: var(--dark-color);
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* إخفاء زر القائمة على الشاشات الكبيرة */
+.menu-toggle {
+    display: none;
+}
+
+/* تنسيق الناف بار على شاشات الموبايل */
+@media (max-width: 768px) {
+
+    /* السماح بظهور زر القائمة */
+    .menu-toggle {
+        display: block;
+        background: none;
+        border: none;
+        font-size: 28px;
+        color: var(--dark-color);
+        cursor: pointer;
+    }
+
+    /* تجهيز القائمة لتظهر عند فتحها */
+    .main-nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: 100%;
+        background-color: white;
+        flex-direction: column;
+        padding: 25px 0;
+        gap: 22px;
+        box-shadow: 0 8px 15px rgba(0, 0, 0, 0.08);
+    }
+
+    /* إظهار القائمة عند إضافة كلاس open */
+    .main-nav.open {
+        display: flex;
+    }
+        /* عرض بطاقات خدمات الصفحة الرئيسية ببطاقتين في كل صف */
+    .services .services-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+}
+
+/* =========================
+   جعل قسم العروض متجاوبًا
+========================= */
+
+/* تنسيق العروض على الشاشات المتوسطة */
+@media (max-width: 900px) {
+
+    /* عرض بطاقتين بجانب بعض */
+    .offers-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+}
+
+/* تنسيق العروض على شاشات الموبايل */
+@media (max-width: 600px) {
+
+    /* عرض بطاقة واحدة في كل صف */
+    .offers-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    /* ضبط المساحة حول قسم العروض */
+    .offers {
+        padding: 50px 6%;
+    }
+
+    /* توحيد ارتفاع صور العروض */
+    .offer-card img {
+        height: 220px;
+    }
+
+    /* تحسين المساحة الداخلية للبطاقة */
+    .offer-info {
+        padding: 22px;
+    }
+
+    /* تحسين حجم عنوان الرحلة */
+    .offer-info h3 {
+        font-size: 20px;
+        line-height: 1.6;
+    }
+
+    /* تحسين قراءة وصف الرحلة */
+    .offer-info p {
+        font-size: 15px;
+        line-height: 1.9;
+    }
+
+    /* جعل زر الحجز واضحًا */
+    .offer-info a {
+        padding: 12px 25px;
+    }
+}
+
+/* =========================
+   تنسيق فوتر TRAVIA
+========================= */
+
+/* الخلفية والمساحة العامة للفوتر */
+.footer {
+    background-color: var(--dark-color);
+    color: var(--white-color);
+    padding: 55px 8% 20px;
+}
+
+/* توزيع أعمدة الفوتر */
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 45px;
+    padding-bottom: 35px;
+}
+
+/* تنسيق شعار TRAVIA */
+.footer-about h2 {
+    color: var(--accent-color);
+    font-size: 30px;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+/* وصف الوكالة */
+.footer-about p {
+    line-height: 1.9;
+    color: #E0E0E0;
+}
+
+/* عناوين أعمدة الفوتر */
+.footer h3 {
+    color: var(--accent-color);
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+/* ترتيب روابط الفوتر */
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+/* تنسيق روابط الفوتر */
+.footer-links a,
+.footer-contact a {
+    color: var(--white-color);
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+/* تأثير الروابط عند مرور الماوس */
+.footer-links a:hover,
+.footer-contact a:hover {
+    color: var(--accent-color);
+    transform: translateX(-4px);
+}
+
+/* تنسيق نصوص التواصل */
+.footer-contact p {
+    color: #E0E0E0;
+    line-height: 1.8;
+}
+
+/* زر التواصل */
+.footer-contact a {
+    display: inline-block;
+    background-color: var(--primary-color);
+    padding: 11px 22px;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+/* شريط حقوق النشر */
+.copyright {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    padding-top: 20px;
+    text-align: center;
+    color: #E0E0E0;
+    font-size: 14px;
+}
+
+/* جعل الفوتر متجاوبًا مع الموبايل */
+@media (max-width: 768px) {
+
+    /* ترتيب الأعمدة تحت بعضها */
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    /* توسيط محتوى الأعمدة */
+    .footer-about,
+    .footer-links,
+    .footer-contact {
+        text-align: center;
+        align-items: center;
+    }
+
+    /* ضبط المساحة على الموبايل */
+    .footer {
+        padding: 40px 7% 20px;
+    }
+}
+
+/* =========================
+   تحسين توزيع أعمدة الفوتر
+========================= */
+
+/* ضبط الأعمدة الثلاثة */
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: start;
+    gap: 35px;
+    direction: rtl;
+}
+
+/* توحيد اتجاه ومحاذاة محتوى الأعمدة */
+.footer-about,
+.footer-links,
+.footer-contact {
+    text-align: right;
+    align-items: flex-start;
+}
+
+/* ترتيب الروابط تحت عنوانها مباشرة */
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin: 0;
+}
+
+/* توحيد المسافات حول العناوين */
+.footer h3,
+.footer-about h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+/* ضبط ارتفاع النصوص */
+.footer-about p,
+.footer-contact p {
+    line-height: 1.9;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+/* توسيط حقوق النشر */
+.copyright {
+    text-align: center;
+}
+
+/* ترتيب الأعمدة على الموبايل */
+@media (max-width: 768px) {
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .footer-about,
+    .footer-links,
+    .footer-contact {
+        text-align: center;
+        align-items: center;
+    }
+}
+/* إصلاح محاذاة روابط الفوتر */
+.footer-links {
+    justify-content: flex-start;
+    align-items: flex-start;
+    margin: 0;
+}
+
+/* توحيد بداية الأعمدة الثلاثة */
+.footer-container {
+    align-items: start;
+}
+

@@ -1,0 +1,578 @@
+/* =========================
+   الواجهة السينمائية لصفحة من نحن
+========================= */
+
+/* المساحة الرئيسية والصورة الخلفية */
+.about-hero {
+    min-height: 620px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 60px 8%;
+
+    /* صورة السفر */
+    background-image: url("images/about-hero.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* طبقة شفافة فوق الصورة */
+.about-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to left,
+        rgba(18, 59, 80, 0.08),
+        rgba(18, 59, 80, 0.55)
+    );
+}
+
+/* محتوى النص */
+.about-hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 550px;
+    text-align: right;
+}
+
+/* العبارة الإنجليزية الصغيرة */
+.about-label {
+    color: #F2C58A;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+/* العنوان الرئيسي */
+.about-hero-content h1 {
+    color: white;
+    font-size: 48px;
+    line-height: 1.5;
+    margin: 20px 0;
+}
+
+/* وصف الوكالة */
+.about-hero-content p {
+    color: white;
+    font-size: 18px;
+    line-height: 2;
+    margin-bottom: 30px;
+}
+
+/* زر اكتشف قصتنا */
+
+.about-hero-btn {
+    display: inline-block;
+    background-color: var(--accent-color);
+    color: var(--dark-color);
+    padding: 18px 42px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-size: 19px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+/* تأثير الزر عند مرور الماوس */
+.about-hero-btn:hover {
+    background-color: white;
+    transform: translateY(-4px);
+}
+
+/* تنسيق الواجهة على الهواتف */
+@media (max-width: 768px) {
+    .about-hero {
+        min-height: 520px;
+        padding: 45px 6%;
+        justify-content: center;
+        background-position: center;
+    }
+
+    .about-hero-content {
+        text-align: center;
+    }
+
+    .about-hero-content h1 {
+        font-size: 32px;
+    }
+
+    .about-hero-content p {
+        font-size: 15px;
+    }
+}
+/* حركة موجية ناعمة للعنوان كاملًا */
+.wave-title {
+    animation: titleWave 3s ease-in-out infinite;
+    transform-origin: center;
+}
+
+/* حركة العنوان للأعلى والأسفل */
+@keyframes titleWave {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-6px);
+    }
+}
+/* =========================
+   تنسيق قسم حكايتنا - ألبوم الذكريات
+========================= */
+
+/* الحاوية الرئيسية للقسم */
+.our-story {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+    padding: 90px 8%;
+    background-color: #F8F1E7;
+    direction: ltr;
+}
+
+/* مساحة الصور المتداخلة */
+.story-images {
+    position: relative;
+    min-height: 430px;
+}
+
+/* الصورة الرئيسية */
+.story-main-img {
+    width: 75%;
+    height: 370px;
+    object-fit: cover;
+    border: 10px solid white;
+    border-radius: 5px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    transform: rotate(-4deg);
+}
+
+/* الصورة الصغيرة المتداخلة */
+.story-small-img {
+    position: absolute;
+    width: 48%;
+    height: 220px;
+    object-fit: cover;
+    border: 9px solid white;
+    border-radius: 5px;
+    bottom: 0;
+    right: 0;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    transform: rotate(5deg);
+}
+
+/* تنسيق النص التعريفي */
+.story-content {
+    direction: rtl;
+    text-align: right;
+}
+
+/* عنوان OUR STORY */
+.story-label {
+    color: var(--primary-color);
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+/* العنوان الرئيسي */
+.story-content h2 {
+    color: var(--dark-color);
+    font-size: 36px;
+    margin: 18px 0;
+}
+
+/* الفقرات */
+.story-content p {
+    color: var(--text-color);
+    font-size: 16px;
+    line-height: 2;
+    margin-bottom: 18px;
+}
+
+/* زر اكتشاف الوجهات */
+.story-btn {
+    display: inline-block;
+    background-color: var(--dark-color);
+    color: white;
+    padding: 13px 28px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.story-btn:hover {
+    background-color: var(--primary-color);
+    transform: translateY(-4px);
+}
+
+/* تنسيق القسم على شاشات الموبايل */
+@media (max-width: 768px) {
+    .our-story {
+        grid-template-columns: 1fr;
+        padding: 45px 6%;
+        gap: 35px;
+    }
+
+    .story-images {
+        min-height: 350px;
+    }
+
+    .story-main-img {
+        height: 300px;
+    }
+
+    .story-small-img {
+        height: 170px;
+    }
+
+    .story-content {
+        text-align: center;
+    }
+
+    .story-content h2 {
+        font-size: 28px;
+    }
+}
+/* =========================
+   قسم قيم TRAVIA
+========================= */
+
+/* الحاوية الرئيسية للقسم */
+.values-section {
+    padding: 85px 8%;
+    background-color: #F8F1E7;
+    text-align: center;
+}
+
+/* عنوان القسم */
+.values-heading {
+    margin-bottom: 50px;
+}
+
+.values-heading span {
+    color: var(--primary-color);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.values-heading h2 {
+    color: var(--dark-color);
+    font-size: 34px;
+    margin: 15px 0;
+}
+
+.values-heading p {
+    color: var(--text-color);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* ترتيب القيم الثلاث */
+.values-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* تصميم كل قيمة */
+.value-item {
+    padding: 35px 25px;
+    background-color: white;
+    border-radius: 18px;
+    border-bottom: 4px solid var(--accent-color);
+    box-shadow: 0 8px 25px rgba(18, 59, 80, 0.06);
+    transition: 0.3s ease;
+}
+
+/* حركة ناعمة عند مرور الماوس */
+.value-item:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 14px 30px rgba(18, 59, 80, 0.12);
+}
+
+/* الأيقونات */
+.value-icon {
+    color: var(--accent-color);
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+/* عنوان كل قيمة */
+.value-item h3 {
+    color: var(--dark-color);
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+/* وصف كل قيمة */
+.value-item p {
+    color: var(--text-color);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* تنسيق القسم للموبايل */
+@media (max-width: 768px) {
+    .values-section {
+        padding: 50px 6%;
+    }
+
+    .values-heading h2 {
+        font-size: 27px;
+    }
+
+    .values-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+/* =========================
+   قسم رحلتنا مع TRAVIA
+========================= */
+
+/* الخلفية والمساحة العامة */
+.journey-section {
+    padding: 85px 8%;
+    background-color: #FFFFFF;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* عنوان القسم */
+.journey-heading {
+    margin-bottom: 65px;
+}
+
+.journey-heading span {
+    color: var(--primary-color);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.journey-heading h2 {
+    color: var(--dark-color);
+    font-size: 34px;
+    margin: 15px 0;
+}
+
+.journey-heading p {
+    color: var(--text-color);
+    font-size: 16px;
+}
+
+/* ترتيب مراحل الرحلة */
+.journey-track {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+    max-width: 1050px;
+    margin: auto;
+    position: relative;
+}
+
+/* الخط الذي يربط المراحل */
+.journey-track::before {
+    content: "";
+    position: absolute;
+    top: 38px;
+    left: 16%;
+    right: 16%;
+    border-top: 2px dashed var(--accent-color);
+}
+
+/* كل مرحلة */
+.journey-step {
+    position: relative;
+    z-index: 1;
+    padding: 0 15px;
+}
+
+/* دائرة الأيقونة */
+.journey-icon {
+    width: 76px;
+    height: 76px;
+    margin: 0 auto 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: #F8F1E7;
+    border: 2px solid var(--accent-color);
+    color: var(--primary-color);
+    font-size: 32px;
+    transition: 0.3s ease;
+}
+
+/* حركة الأيقونة عند مرور الماوس */
+.journey-step:hover .journey-icon {
+    background-color: var(--primary-color);
+    color: white;
+    transform: translateY(-7px) rotate(8deg);
+}
+
+/* رقم المرحلة */
+.journey-number {
+    display: block;
+    color: var(--accent-color);
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* عنوان المرحلة */
+.journey-step h3 {
+    color: var(--dark-color);
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+/* وصف المرحلة */
+.journey-step p {
+    color: var(--text-color);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* ترتيب المراحل على الموبايل */
+@media (max-width: 768px) {
+    .journey-section {
+        padding: 50px 6%;
+    }
+
+    .journey-heading h2 {
+        font-size: 28px;
+    }
+
+    .journey-track {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    /* تحويل الخط إلى خط عمودي */
+    .journey-track::before {
+        top: 35px;
+        bottom: 35px;
+        left: 50%;
+        right: auto;
+        border-top: none;
+        border-left: 2px dashed var(--accent-color);
+    }
+}
+/* =========================
+   قسم إحصائيات TRAVIA
+========================= */
+
+/* الخلفية الرئيسية */
+.stats-section {
+    padding: 85px 8%;
+    background-color: #123B50;
+    color: white;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* عنوان القسم */
+.stats-heading {
+    margin-bottom: 60px;
+}
+
+.stats-heading span {
+    color: #DCA96A;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.stats-heading h2 {
+    color: white;
+    font-size: 36px;
+    margin: 18px 0;
+}
+
+.stats-heading p {
+    color: #E0E0E0;
+    font-size: 16px;
+}
+
+/* توزيع الأرقام */
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    max-width: 1150px;
+    margin: auto;
+}
+
+/* كل إحصائية */
+.stat-item {
+    padding: 20px 15px;
+    border-left: 1px solid rgba(220, 169, 106, 0.4);
+}
+
+/* إزالة الخط من آخر عنصر */
+.stat-item:last-child {
+    border-left: none;
+}
+
+/* أيقونات الإحصائيات */
+.stat-icon {
+    color: #DCA96A;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+/* الأرقام الكبيرة */
+.stat-item h3 {
+    color: white;
+    font-size: 45px;
+    font-weight: bold;
+    margin: 10px 0;
+    direction: ltr;
+}
+
+/* وصف الأرقام */
+.stat-item p {
+    color: #E8DCCB;
+    font-size: 15px;
+    margin-top: 12px;
+}
+
+/* الملاحظة أسفل القسم */
+.stats-note {
+    color: #DCA96A;
+    font-size: 12px;
+    margin-top: 45px;
+}
+
+/* تنسيق الإحصائيات للموبايل */
+@media (max-width: 768px) {
+    .stats-section {
+        padding: 55px 6%;
+    }
+
+    .stats-heading h2 {
+        font-size: 28px;
+    }
+
+    .stats-container {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 30px;
+    }
+
+    .stat-item:nth-child(2) {
+        border-left: none;
+    }
+
+    .stat-item h3 {
+        font-size: 34px;
+    }
+}

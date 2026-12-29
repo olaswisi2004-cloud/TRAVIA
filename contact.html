@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <!-- إعدادات الصفحة -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- عنوان الصفحة -->
+    <title>تواصل معنا | TRAVIA</title>
+
+    <!-- ربط ملفات التنسيق -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contact.css">
+</head>
+
+<body>
+
+    <!-- الهيدر الرئيسي للموقع -->
+    <header class="main-header">
+
+        <!-- شعار الوكالة -->
+        <div class="logo">TRAVIA</div>
+
+        <!-- زر قائمة الموبايل -->
+        <button class="menu-toggle" id="menu-toggle"
+            aria-label="فتح القائمة">☰</button>
+
+        <!-- روابط التنقل -->
+        <nav class="main-nav" id="main-nav">
+            <a href="index.html">الرئيسية</a>
+            <a href="destinations.html">الوجهات</a>
+            <a href="offers.html">عروضنا</a>
+            <a href="services.html">خدماتنا</a>
+            <a href="about.html">من نحن</a>
+            <a href="contact.html" class="active">تواصل معنا</a>
+            <a href="booking.html" class="nav-booking">احجز رحلتك</a>
+        </nav>
+
+    </header>
+
+    <!-- الواجهة الرئيسية لصفحة التواصل -->
+    <section class="contact-hero">
+
+        <!-- محتوى الواجهة -->
+        <div class="contact-hero-content">
+
+            <!-- العنوان الإنجليزي الصغير -->
+            <span>LET'S CONNECT</span>
+
+            <!-- العنوان الرئيسي -->
+            <h1>خلينا نخطط لرحلتك القادمة</h1>
+
+            <!-- وصف قصير -->
+            <p>تواصل معنا .. نحن هنا لمساعدتك في أي وقت.</p>
+
+            <!-- زر الانتقال إلى نموذج التواصل -->
+            <a href="#contact-details" class="contact-hero-btn">
+                تواصل معنا
+            </a>
+
+        </div>
+
+    </section>
+
+
+<!-- =========================
+     قسم التواصل الجديد في TRAVIA
+========================= -->
+<section class="contact-main-section" id="contact-details"></section>
+
+    <!-- عنوان القسم -->
+    <div class="contact-main-heading">
+        <span>WE WOULD LOVE TO HEAR FROM YOU</span>
+        <h2>خلينا نبدأ حكاية جديدة</h2>
+        <p>نحن هنا لنساعدك في كل خطوة نحو رحلتك القادمة.</p>
+    </div>
+
+    <!-- الأعمدة الثلاثة لقسم التواصل -->
+    <div class="contact-main-grid">
+
+        <!-- العمود الأول: صورة السفر -->
+        <div class="contact-travel-image">
+            <img src="images/contact-side.jpg"
+                 alt="حقيبة سفر وكاميرا وجواز سفر">
+
+            <div class="contact-image-caption">
+                <span>YOUR NEXT ADVENTURE</span>
+                <h3>العالم بانتظارك!</h3>
+                <p>دعينا نساعدك في اختيار وجهتك القادمة.</p>
+            </div>
+        </div>
+
+        <!-- العمود الثاني: معلومات التواصل -->
+        <div class="contact-info-card">
+
+            <span class="contact-small-title">GET IN TOUCH</span>
+            <h2>معلومات التواصل</h2>
+            <p class="contact-card-description">
+                يسعدنا أن نكون بالقرب منك ونجيب عن استفساراتك.
+            </p>
+
+            <!-- الموقع -->
+            <div class="contact-detail-row">
+                <div class="contact-detail-icon">📍</div>
+                <div>
+                    <h3>مقرنا</h3>
+                    <p>غزة - فلسطين</p>
+                </div>
+            </div>
+
+            <!-- الهاتف -->
+            <div class="contact-detail-row">
+                <div class="contact-detail-icon">☎</div>
+                <div>
+                    <h3>هاتفنا</h3>
+                    <p>+970 59 123 4567</p>
+                </div>
+            </div>
+
+            <!-- البريد -->
+            <div class="contact-detail-row">
+                <div class="contact-detail-icon">✉</div>
+                <div>
+                    <h3>البريد الإلكتروني</h3>
+                    <p>info@travia.com</p>
+                </div>
+            </div>
+
+            <!-- ساعات العمل -->
+            <div class="contact-detail-row">
+                <div class="contact-detail-icon">◷</div>
+                <div>
+                    <h3>ساعات العمل</h3>
+                    <p>السبت إلى الخميس</p>
+                    <p>9:00 صباحًا - 6:00 مساءً</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- العمود الثالث: نموذج الرسالة -->
+        <div class="contact-message-card">
+
+            <span class="contact-small-title">SEND A MESSAGE</span>
+            <h2>أرسل لنا رسالة</h2>
+            <p class="contact-card-description">
+                أخبرينا بما تحتاجينه وسنسعد بمساعدتك.
+            </p>
+
+            <form id="contact-form">
+
+                <!-- الاسم الكامل -->
+                <div class="contact-field">
+                    <label for="contact-name">الاسم الكامل</label>
+                    <input type="text" id="contact-name"
+                           placeholder="اكتب اسمك الكامل" required>
+                </div>
+
+                <!-- البريد الإلكتروني -->
+                <div class="contact-field">
+                    <label for="contact-email">البريد الإلكتروني</label>
+                    <input type="email" id="contact-email"
+                           placeholder="example@email.com" required>
+                </div>
+
+                <!-- موضوع الرسالة -->
+                <div class="contact-field">
+                    <label for="contact-subject">موضوع الرسالة</label>
+                    <input type="text" id="contact-subject"
+                           placeholder="موضوع رسالتك" required>
+                </div>
+
+                <!-- نص الرسالة -->
+                <div class="contact-field">
+                    <label for="contact-message">رسالتك</label>
+                    <textarea id="contact-message"
+                              placeholder="اكتب رسالتك هنا..."
+                              rows="5" required></textarea>
+                </div>
+
+                <!-- زر الإرسال -->
+                <button type="submit" class="contact-send-btn">
+                    إرسال الرسالة ✈
+                </button>
+
+            </form>
+        </div>
+
+    </div>
+</section>
+
+   
+
+
+    <!-- ربط ملف JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

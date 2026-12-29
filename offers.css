@@ -1,0 +1,276 @@
+/* =========================
+   تنسيق الواجهة الترحيبية لصفحة العروض
+========================= */
+
+/* تصميم القسم الرئيسي */
+.offers-hero {
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 50px 20px;
+
+    /* صورة الطائرة مع طبقة شفافة */
+    background:
+        linear-gradient(rgba(18, 59, 80, 0.65), rgba(18, 59, 80, 0.65)),
+        url("images/offers-hero.jpg");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+/* تحديد عرض محتوى الواجهة */
+.offers-hero-content {
+    max-width: 750px;
+}
+
+/* تنسيق عنوان الصفحة */
+.offers-hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+/* تنسيق وصف الصفحة */
+.offers-hero p {
+    font-size: 18px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+/* تنسيق زر اكتشفي العروض */
+.offers-hero-btn {
+    display: inline-block;
+    background-color: white;
+    color: var(--dark-color);
+    padding: 13px 30px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+/* تأثير الزر عند تمرير الماوس */
+.offers-hero-btn:hover {
+    background-color: var(--accent-color);
+    color: white;
+    transform: translateY(-4px);
+}
+
+/* =========================
+   تنسيق قسم عروض العائلات
+========================= */
+
+/* المساحة الخارجية للقسم */
+.family-offers {
+    padding: 70px 8%;
+    background-color: var(--background-color);
+}
+
+/* عنوان قسم العروض */
+.offers-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.offers-heading span {
+    color: var(--primary-color);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.offers-heading h2 {
+    color: var(--dark-color);
+    font-size: 32px;
+    margin: 12px 0;
+}
+
+.offers-heading p {
+    color: var(--text-color);
+    line-height: 1.8;
+}
+
+/* البطاقة الرئيسية للعرض */
+.family-offer-card {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    align-items: stretch;
+    background-color: var(--white-color);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.09);
+    transition: 0.3s ease;
+}
+
+/* حركة بسيطة عند تمرير الماوس */
+.family-offer-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.13);
+}
+
+/* مساحة صورة الرحلة */
+.family-offer-image {
+    min-height: 420px;
+}
+
+.family-offer-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* مساحة تفاصيل العرض */
+.family-offer-info {
+    padding: 40px;
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* شارة العرض العائلي */
+.offer-label {
+    display: inline-block;
+    width: fit-content;
+    background-color: #F5E9D7;
+    color: var(--dark-color);
+    padding: 9px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* عنوان الرحلة */
+.family-offer-info h3 {
+    color: var(--dark-color);
+    font-size: 27px;
+    line-height: 1.6;
+    margin: 22px 0 12px;
+}
+
+/* وصف الرحلة */
+.family-offer-info > p {
+    color: var(--text-color);
+    font-size: 15px;
+    line-height: 2;
+}
+
+/* تفاصيل المدة والوجهات */
+.family-offer-details {
+    margin: 18px 0;
+    border-right: 3px solid var(--primary-color);
+    padding-right: 15px;
+}
+
+.family-offer-details p {
+    color: var(--dark-color);
+    font-weight: bold;
+    margin: 12px 0;
+}
+
+/* مساحة السعر */
+.family-offer-price {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin: 12px 0 25px;
+}
+
+.family-offer-price span {
+    color: var(--text-color);
+    font-size: 14px;
+}
+
+.family-offer-price strong {
+    color: var(--dark-color);
+    font-size: 29px;
+}
+
+/* زر الحجز */
+.offer-book-btn {
+    display: inline-block;
+    width: fit-content;
+    background-color: var(--primary-color);
+    color: white;
+    text-decoration: none;
+    padding: 13px 28px;
+    border-radius: 9px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+/* تأثير زر الحجز */
+.offer-book-btn:hover {
+    background-color: var(--dark-color);
+    transform: translateY(-3px);
+}
+
+/* تنسيق البطاقة على شاشات الموبايل */
+@media (max-width: 768px) {
+
+    .family-offers {
+        padding: 40px 5%;
+    }
+
+    .offers-heading h2 {
+        font-size: 25px;
+    }
+
+    .family-offer-card {
+        grid-template-columns: 1fr;
+    }
+
+    .family-offer-image {
+        min-height: 260px;
+    }
+
+    .family-offer-info {
+        padding: 25px;
+    }
+
+    .family-offer-info h3 {
+        font-size: 23px;
+    }
+
+    .offer-book-btn {
+        width: 100%;
+        text-align: center;
+        box-sizing: border-box;
+    }
+}
+
+/* =========================
+   تنسيق قسم عروض الأصدقاء
+========================= */
+
+/* خلفية بيضاء ومساحة حول عرض الأصدقاء */
+.friends-offers {
+    padding: 70px 8%;
+    background-color: var(--white-color);
+}
+
+/* ضبط المسافات على شاشات الموبايل */
+@media (max-width: 768px) {
+    .friends-offers {
+        padding: 40px 5%;
+    }
+}
+/* =========================
+   تنسيق قسم عروض المغامرات
+========================= */
+
+/* خلفية قسم سويسرا */
+.adventure-offers {
+    padding: 70px 8%;
+    background-color: var(--background-color);
+}
+
+/* تنسيق القسم على الموبايل */
+@media (max-width: 768px) {
+    .adventure-offers {
+        padding: 40px 5%;
+    }
+}

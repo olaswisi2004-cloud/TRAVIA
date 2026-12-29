@@ -1,0 +1,268 @@
+/* =========================
+   تنسيق الواجهة الرئيسية لصفحة الخدمات
+========================= */
+
+.services-hero {
+    /* ترتيب النص والصورة بجانب بعض */
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 45px;
+
+    /* المساحات والخلفية */
+    padding: 70px 8%;
+    background-color: var(--background-color);
+}
+
+/* تنسيق الجزء النصي */
+.services-hero-content {
+    text-align: right;
+}
+
+/* تنسيق العنوان الإنجليزي الصغير */
+.services-hero-content span {
+    color: var(--primary-color);
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* تنسيق العنوان الرئيسي */
+.services-hero-content h1 {
+    color: var(--dark-color);
+    font-size: 38px;
+    line-height: 1.6;
+    margin: 18px 0;
+}
+
+/* تنسيق الوصف */
+.services-hero-content p {
+    color: var(--text-color);
+    font-size: 17px;
+    line-height: 2;
+    margin-bottom: 30px;
+}
+
+/* تنسيق زر اكتشف خدماتنا */
+.services-hero-btn {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 13px 28px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+/* تأثير عند مرور الماوس على الزر */
+.services-hero-btn:hover {
+    background-color: var(--dark-color);
+    transform: translateY(-4px);
+}
+
+/* تنسيق إطار الصورة */
+.services-hero-image {
+    height: 380px;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+/* ضبط أبعاد الصورة */
+.services-hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* =========================
+   تنسيق صفحة الخدمات للموبايل
+========================= */
+
+@media (max-width: 768px) {
+
+    /* عرض النص والصورة بشكل عمودي */
+    .services-hero {
+        grid-template-columns: 1fr;
+        padding: 40px 5%;
+        gap: 25px;
+    }
+
+    /* تصغير العنوان */
+    .services-hero-content h1 {
+        font-size: 29px;
+    }
+
+    /* تقليل ارتفاع الصورة */
+    .services-hero-image {
+        height: 260px;
+    }
+}
+/* =========================
+   تنسيق قسم الخدمات
+========================= */
+
+/* =========================
+   تنسيق قسم الخدمات الجديد
+========================= */
+
+/* المساحة العامة لقسم الخدمات */
+.services-section {
+    padding: 80px 7%;
+    background-color: #F8F5EF;
+}
+
+/* عنوان قسم الخدمات */
+.services-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.services-heading span {
+    color: var(--primary-color);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.services-heading h2 {
+    color: var(--dark-color);
+    font-size: 34px;
+    margin: 15px 0;
+}
+
+.services-heading p {
+    color: var(--text-color);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* ترتيب البطاقات بجانب بعضها */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+    max-width: 1250px;
+    margin: auto;
+}
+
+/* الشكل الخارجي لكل بطاقة */
+.service-card {
+    background-color: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(18, 59, 80, 0.07);
+    transition: 0.3s ease;
+}
+
+/* حركة البطاقة عند مرور الماوس */
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 28px rgba(18, 59, 80, 0.14);
+}
+
+/* تنسيق صور الخدمات */
+.service-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+/* المساحة الداخلية للبطاقة */
+.service-info {
+    padding: 22px 18px;
+    text-align: center;
+}
+
+/* اسم الخدمة */
+.service-info h3 {
+    color: var(--dark-color);
+    font-size: 18px;
+    margin: 0 0 12px;
+}
+
+/* وصف الخدمة */
+.service-info p {
+    color: var(--text-color);
+    font-size: 14px;
+    line-height: 1.9;
+    min-height: 80px;
+    margin-bottom: 18px;
+}
+
+/* زر الخدمة */
+.service-info a {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+/* تأثير زر الخدمة */
+.service-info a:hover {
+    background-color: var(--dark-color);
+}
+
+/* تأثير زر الحجز */
+.service-info a:hover {
+    background-color: var(--dark-color);
+}
+
+/* =========================
+   تنسيق الخدمات على الموبايل
+========================= */
+
+@media (max-width: 768px) {
+
+    /* عرض بطاقة واحدة في كل صف */
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* تقليل المساحات */
+    .services-section {
+        padding: 40px 5%;
+    }
+
+    /* تصغير عنوان القسم */
+    .services-heading h2 {
+        font-size: 26px;
+    }
+}
+/* =========================
+   جعل قسم الخدمات متجاوبًا
+========================= */
+
+/* تنسيق الأجهزة اللوحية */
+@media (max-width: 1024px) {
+    .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* تنسيق الهواتف */
+@media (max-width: 768px) {
+    .services-section {
+        padding: 45px 5%;
+    }
+
+    .services-heading h2 {
+        font-size: 27px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .service-card img {
+        height: 220px;
+    }
+}
